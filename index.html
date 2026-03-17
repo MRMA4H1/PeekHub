@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>PeekHub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOGIN SCREEN -->
+<div class="login-screen" id="loginScreen">
+  <div class="login-box">
+    <h1>PeekHub</h1>
+    <p>Just Watch. Stay Silent 👀</p>
+
+    <input type="text" id="nameInput" placeholder="Enter your name..." />
+    <button onclick="login()">Enter</button>
+  </div>
+</div>
+
+<!-- MAIN APP -->
+<div id="app" class="app hidden">
+
+  <div class="navbar">
+    <div class="logo">PeekHub</div>
+    <div class="user" id="userName"></div>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <div class="container">
+
+    <div class="left">
+      <div class="menu">🏠 Home</div>
+      <div class="menu">👤 Profile</div>
+      <div class="menu">⚙️ Settings</div>
+    </div>
+
+    <div class="feed">
+
+      <div class="post">
+        <h4>John Doe</h4>
+        <p>Welcome to PeekHub 🌿</p>
+      </div>
+
+      <div class="post">
+        <h4>Sarah Khan</h4>
+        <p>Enjoy scrolling 👀</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
